@@ -11,7 +11,7 @@
 <br />
 
 <!-- Animated Dubai AI Skyline Coding Banner -->
-<img src="./assets/coding-dubai-ai.gif" width="640" alt="Animated ML engineer coding with Dubai skyline" />
+<img src="./assets/coding-dubai-ai.gif?v=2" width="640" alt="Animated ML engineer coding with Dubai skyline" />
 
 <br /><br />
 
