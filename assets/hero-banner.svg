@@ -1,0 +1,316 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="100%" role="img" aria-label="Allen Biju Varghese — AI &amp; Data Science Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0C223B" />
+    </linearGradient>
+
+    <radialGradient id="screenGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32" />
+      <stop offset="60%" stop-color="#0284C7" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="accentGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="monitorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B1324" />
+      <stop offset="100%" stop-color="#111C33" />
+    </linearGradient>
+
+    <linearGradient id="hoodieGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#0369A1" />
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="900" height="280" rx="18" />
+    </clipPath>
+
+    <clipPath id="screenClip">
+      <rect x="712" y="54" width="154" height="96" rx="6" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 35px;
+      font-weight: 800;
+      fill: #F8FAFC;
+      letter-spacing: -0.5px;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      fill: #38BDF8;
+    }
+    .meta {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 13.5px;
+      font-weight: 500;
+      fill: #94A3B8;
+    }
+    .pillText {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      fill: #7DD3FC;
+      letter-spacing: 0.8px;
+    }
+    .termText {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 11.5px;
+      fill: #CBD5E1;
+    }
+    .badgeMono {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      fill: #E0F2FE;
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+    @keyframes nodePulse {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 0.9; }
+    }
+    @keyframes headBob {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(2px) rotate(1.2deg); }
+    }
+    @keyframes typeLeft {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3px); }
+    }
+    @keyframes typeRight {
+      0%, 100% { transform: translateY(-2.5px); }
+      50% { transform: translateY(1px); }
+    }
+    @keyframes steamRise {
+      0% { transform: translateY(0px); opacity: 0; }
+      35% { opacity: 0.7; }
+      100% { transform: translateY(-14px); opacity: 0; }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes floatAlt {
+      0%, 100% { transform: translateY(-3px); }
+      50% { transform: translateY(4px); }
+    }
+    @keyframes codeScroll {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(-36px); }
+    }
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    .dot-live {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseDot 2s ease-in-out infinite;
+    }
+    .node-a { animation: nodePulse 3.2s ease-in-out infinite; }
+    .node-b { animation: nodePulse 4.1s ease-in-out 0.8s infinite; }
+    .head-group {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: headBob 2.6s ease-in-out infinite;
+    }
+    .arm-left { animation: typeLeft 0.38s ease-in-out infinite; }
+    .arm-right { animation: typeRight 0.38s ease-in-out infinite; }
+    .steam-1 { animation: steamRise 2.4s ease-out infinite; }
+    .steam-2 { animation: steamRise 2.4s ease-out 1.1s infinite; }
+    .float-1 { animation: floatSlow 3.6s ease-in-out infinite; }
+    .float-2 { animation: floatAlt 4.2s ease-in-out infinite; }
+    .code-lines { animation: codeScroll 5s linear infinite; }
+    .blink { animation: cursorBlink 1s step-end infinite; }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base card -->
+    <rect x="0" y="0" width="900" height="280" rx="18" fill="url(#bgGrad)" />
+
+    <!-- Subtle grid -->
+    <g stroke="#1E293B" stroke-width="1" opacity="0.45">
+      <line x1="0" y1="56" x2="900" y2="56" />
+      <line x1="0" y1="112" x2="900" y2="112" />
+      <line x1="0" y1="168" x2="900" y2="168" />
+      <line x1="0" y1="224" x2="900" y2="224" />
+      <line x1="150" y1="0" x2="150" y2="280" />
+      <line x1="300" y1="0" x2="300" y2="280" />
+      <line x1="450" y1="0" x2="450" y2="280" />
+      <line x1="600" y1="0" x2="600" y2="280" />
+      <line x1="750" y1="0" x2="750" y2="280" />
+    </g>
+
+    <!-- Ambient glows -->
+    <circle cx="150" cy="70" r="190" fill="url(#accentGlow)" />
+    <circle cx="710" cy="135" r="185" fill="url(#screenGlow)" />
+
+    <!-- Subtle neural constellation in center/left -->
+    <g stroke="#38BDF8" stroke-width="1" stroke-dasharray="3 4" opacity="0.22">
+      <line x1="430" y1="52" x2="488" y2="96" />
+      <line x1="488" y1="96" x2="455" y2="165" />
+      <line x1="488" y1="96" x2="545" y2="75" />
+      <line x1="455" y1="165" x2="520" y2="205" />
+    </g>
+    <circle cx="430" cy="52" r="3" fill="#38BDF8" class="node-a" />
+    <circle cx="488" cy="96" r="3.5" fill="#818CF8" class="node-b" />
+    <circle cx="455" cy="165" r="2.8" fill="#38BDF8" class="node-a" />
+    <circle cx="545" cy="75" r="2.5" fill="#38BDF8" class="node-b" />
+    <circle cx="520" cy="205" r="2.5" fill="#818CF8" class="node-a" />
+
+    <!-- LEFT SIDE: Identity & Info -->
+    <g transform="translate(44, 46)">
+      <!-- Live status pill -->
+      <rect x="0" y="0" width="292" height="26" rx="13" fill="#0F2942" stroke="#1E4976" stroke-width="1" />
+      <circle cx="15" cy="13" r="4.2" fill="#10B981" class="dot-live" />
+      <text x="27" y="17" class="pillText">AI &amp; DATA SCIENCE • OPEN TO ROLES</text>
+
+      <!-- Main Name -->
+      <text x="0" y="72" class="title">Allen Biju Varghese</text>
+
+      <!-- Subtitle -->
+      <text x="0" y="102" class="subtitle">ML • Computer Vision • NLP • Explainable AI</text>
+
+      <!-- Meta Info -->
+      <text x="0" y="132" class="meta">SJCET Palai (2023–2027)  |  Aiming for ML Roles in Dubai, UAE</text>
+
+      <!-- Terminal Command Bar -->
+      <g transform="translate(0, 154)">
+        <rect x="0" y="0" width="388" height="34" rx="8" fill="#090E1A" stroke="#1E293B" stroke-width="1" />
+        <text x="14" y="21" class="termText">
+          <tspan fill="#10B981" font-weight="700">allen@ai</tspan><tspan fill="#64748B">:</tspan><tspan fill="#38BDF8">~</tspan><tspan fill="#64748B">$ </tspan>python train_pipeline.py --edge
+        </text>
+        <rect x="296" y="11" width="7" height="13" rx="1" fill="#38BDF8" class="blink" />
+      </g>
+    </g>
+
+    <!-- RIGHT SIDE: Animated Boy Working at Computer -->
+    <g id="coding-scene">
+      <!-- Floating AI / Code Chips -->
+      <g class="float-1">
+        <rect x="526" y="42" width="52" height="22" rx="6" fill="#0F2942" stroke="#38BDF8" stroke-width="1" opacity="0.9" />
+        <text x="537" y="57" class="badgeMono">&lt;AI/&gt;</text>
+      </g>
+      <g class="float-2">
+        <rect x="818" y="18" width="54" height="22" rx="6" fill="#1E1B4B" stroke="#818CF8" stroke-width="1" opacity="0.9" />
+        <text x="828" y="33" class="badgeMono">95.3%</text>
+      </g>
+
+      <!-- Desk Monitor (Right/Back) -->
+      <!-- Stand -->
+      <rect x="781" y="152" width="16" height="52" fill="#334155" />
+      <rect x="759" y="202" width="60" height="6" rx="3" fill="#475569" />
+      <!-- Frame -->
+      <rect x="706" y="48" width="166" height="108" rx="10" fill="#1E293B" stroke="#475569" stroke-width="2" />
+      <rect x="712" y="54" width="154" height="96" rx="6" fill="url(#monitorGrad)" />
+      <!-- Window dots -->
+      <circle cx="722" cy="63" r="2.6" fill="#EF4444" />
+      <circle cx="731" cy="63" r="2.6" fill="#F59E0B" />
+      <circle cx="740" cy="63" r="2.6" fill="#10B981" />
+
+      <!-- Scrolling Animated Code on Monitor -->
+      <g clip-path="url(#screenClip)">
+        <g class="code-lines">
+          <rect x="722" y="74" width="46" height="4.5" rx="2" fill="#38BDF8" />
+          <rect x="774" y="74" width="32" height="4.5" rx="2" fill="#818CF8" />
+          <rect x="730" y="84" width="70" height="4.5" rx="2" fill="#94A3B8" opacity="0.7" />
+          <rect x="730" y="94" width="44" height="4.5" rx="2" fill="#10B981" />
+          <rect x="780" y="94" width="48" height="4.5" rx="2" fill="#38BDF8" opacity="0.8" />
+          <rect x="738" y="104" width="84" height="4.5" rx="2" fill="#F59E0B" opacity="0.85" />
+          <rect x="730" y="114" width="58" height="4.5" rx="2" fill="#CBD5E1" opacity="0.65" />
+          <rect x="722" y="124" width="36" height="4.5" rx="2" fill="#818CF8" />
+          <rect x="764" y="124" width="64" height="4.5" rx="2" fill="#38BDF8" />
+          <rect x="730" y="134" width="76" height="4.5" rx="2" fill="#10B981" opacity="0.85" />
+          <rect x="722" y="144" width="52" height="4.5" rx="2" fill="#94A3B8" opacity="0.6" />
+          <!-- Repeat block for seamless loop -->
+          <rect x="722" y="154" width="46" height="4.5" rx="2" fill="#38BDF8" />
+          <rect x="774" y="154" width="32" height="4.5" rx="2" fill="#818CF8" />
+          <rect x="730" y="164" width="70" height="4.5" rx="2" fill="#94A3B8" opacity="0.7" />
+          <rect x="730" y="174" width="44" height="4.5" rx="2" fill="#10B981" />
+          <rect x="780" y="174" width="48" height="4.5" rx="2" fill="#38BDF8" opacity="0.8" />
+        </g>
+      </g>
+
+      <!-- Chair Backrest -->
+      <rect x="556" y="132" width="16" height="76" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1.5" />
+      <rect x="564" y="188" width="44" height="20" rx="5" fill="#1E293B" />
+
+      <!-- Boy / Developer Character -->
+      <!-- Hoodie Torso -->
+      <path d="M 576 208 C 576 164, 594 148, 616 148 C 636 148, 650 162, 652 208 Z" fill="url(#hoodieGrad)" />
+      <!-- Hoodie Collar -->
+      <path d="M 602 148 Q 618 158 632 148" fill="none" stroke="#BAE6FD" stroke-width="2.5" stroke-linecap="round" />
+
+      <!-- Head Group (animated subtle bob) -->
+      <g class="head-group">
+        <!-- Neck -->
+        <rect x="610" y="134" width="14" height="16" rx="5" fill="#E0AC69" />
+        <!-- Face -->
+        <circle cx="620" cy="116" r="24" fill="#F1C27D" />
+        <!-- Hair -->
+        <path d="M 595 113 C 594 90, 614 82, 634 88 C 646 92, 646 105, 643 111 C 636 102, 624 100, 611 102 C 602 104, 599 110, 595 113 Z" fill="#1E1B18" />
+        <!-- Glasses -->
+        <rect x="617" y="111" width="11" height="8.5" rx="2.5" fill="#0F172A" fill-opacity="0.25" stroke="#0F172A" stroke-width="1.8" />
+        <rect x="630" y="111" width="10" height="8.5" rx="2.5" fill="#0F172A" fill-opacity="0.25" stroke="#0F172A" stroke-width="1.8" />
+        <line x1="628" y1="115" x2="630" y2="115" stroke="#0F172A" stroke-width="1.8" />
+        <!-- Screen glint on glasses -->
+        <line x1="620" y1="113" x2="624" y2="117" stroke="#38BDF8" stroke-width="1.2" opacity="0.85" />
+        <!-- Subtle smile -->
+        <path d="M 624 127 Q 630 130 634 126" fill="none" stroke="#9C6644" stroke-width="1.8" stroke-linecap="round" />
+        <!-- Headphones -->
+        <path d="M 603 109 C 603 87, 628 84, 636 93" fill="none" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round" />
+        <rect x="597" y="108" width="10" height="17" rx="5" fill="#0F172A" stroke="#38BDF8" stroke-width="2" />
+      </g>
+
+      <!-- Animated Typing Arms -->
+      <g class="arm-right">
+        <path d="M 632 166 L 652 195 L 668 198" fill="none" stroke="#0284C7" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="670" cy="198" r="5" fill="#F1C27D" />
+      </g>
+      <g class="arm-left">
+        <path d="M 608 168 L 634 197 L 654 200" fill="none" stroke="#0EA5E9" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="656" cy="200" r="5.2" fill="#F1C27D" />
+      </g>
+
+      <!-- Laptop on Desk (screen hinged on right, facing the boy on the left) -->
+      <polygon points="698,162 705,162 691,202 684,202" fill="#475569" />
+      <polygon points="695,164 699,164 686,200 682,200" fill="#38BDF8" opacity="0.85" />
+      <!-- Laptop base -->
+      <rect x="646" y="202" width="46" height="6" rx="2.5" fill="#94A3B8" />
+
+      <!-- Coffee Mug + Animated Steam -->
+      <g transform="translate(534, 184)">
+        <path d="M 5 -4 Q 2 -10 6 -15" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round" class="steam-1" />
+        <path d="M 12 -3 Q 15 -9 11 -15" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round" class="steam-2" />
+        <rect x="0" y="0" width="18" height="24" rx="4" fill="#E2E8F0" />
+        <rect x="2" y="6" width="14" height="5" fill="#0284C7" />
+        <path d="M 18 5 C 24 5, 24 17, 18 17" fill="none" stroke="#E2E8F0" stroke-width="2.5" />
+      </g>
+
+      <!-- Desk Surface -->
+      <rect x="510" y="208" width="356" height="10" rx="5" fill="#334155" />
+      <rect x="510" y="208" width="356" height="2.5" rx="1.2" fill="#475569" />
+      <!-- Desk legs -->
+      <rect x="526" y="218" width="8" height="62" fill="#1E293B" />
+      <rect x="842" y="218" width="8" height="62" fill="#1E293B" />
+    </g>
+
+    <!-- Crisp card border -->
+    <rect x="0.75" y="0.75" width="898.5" height="278.5" rx="17.5" fill="none" stroke="#1E293B" stroke-width="1.5" />
+  </g>
+</svg>
