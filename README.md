@@ -6,7 +6,7 @@
 <div align="center">
 
 <!-- Styled Gradient Title Header -->
-<img src="./assets/title-header.svg" width="720" alt="Allen Biju Varghese — AI & Data Science" />
+<img src="./assets/title-header.svg?v=2" width="720" alt="Allen Biju Varghese — AI, Data Science, Machine Learning" />
 
 <br />
 
@@ -105,6 +105,6 @@ Open to **Machine Learning**, **AI Engineering**, and **Data Science** internshi
 [![Connect on LinkedIn](https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/allen-biju-varghese-91a793365)
 [![Send Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:allenbiju05@gmail.com)
 
-<img src="./assets/footer-wave.svg" width="100%" alt="Footer Wave" />
+<img src="./assets/footer-wave.svg?v=2" width="100%" alt="Footer Wave" />
 
 </div>
