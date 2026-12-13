@@ -5,20 +5,20 @@
 
 <div align="center">
 
-<!-- Animated Purple Title -->
-<a href="https://github.com/allenbijuvarghese">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3200&pause=900&color=A855F7&center=true&vCenter=true&multiline=false&width=720&lines=Allen+Biju+Varghese;AI+%26+Data+Science+Student;ML+%E2%80%A2+Computer+Vision+%E2%80%A2+Explainable+AI;Aiming+for+ML+Roles+in+Dubai+%F0%9F%87%A6%F0%9F%87%AA" alt="Typing SVG" />
-</a>
+<!-- Styled Gradient Title Header -->
+<img src="./assets/title-header.svg" width="720" alt="Allen Biju Varghese — AI & Data Science" />
 
 <br />
 
-<!-- Animated Lo-Fi Coding Banner -->
-<img src="./assets/coding-lofi.gif" width="640" alt="Lo-fi coding developer animation" />
+<!-- Animated Dubai AI Skyline Coding Banner -->
+<img src="./assets/coding-dubai-ai.gif" width="640" alt="Animated ML engineer coding with Dubai skyline" />
 
 <br /><br />
 
-<h3>My Focus</h3>
-<b>AI &amp; Data Science • Machine Learning • Computer Vision • Explainable AI</b>
+<!-- Animated Typing Focus -->
+<a href="https://github.com/allenbijuvarghese">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=900&color=C084FC&center=true&vCenter=true&multiline=false&width=680&lines=ML+%E2%80%A2+Computer+Vision+%E2%80%A2+NLP+%E2%80%A2+Explainable+AI;Building+Offline+Multi-Agent+%26+Real-Time+Vision+Systems;Open+to+ML%2FAI+Internships+%E2%80%94+Aiming+for+Dubai+%F0%9F%87%A6%F0%9F%87%AA" alt="Typing SVG" />
+</a>
 
 <br /><br />
 
@@ -44,7 +44,6 @@
 - 🧠 **Core Specialties:** Machine Learning, Computer Vision, Natural Language Processing & Explainable AI (XAI)
 - 🛠️ **What I Build:** End-to-end offline multi-agent pipelines, real-time edge vision systems & clinical ML screening apps
 - 🎯 **Career Goal:** Seeking **ML / AI Internships & Graduate Roles in Dubai, UAE**
-- 📜 **Certification:** Python for Data Science — *NPTEL, IIT Madras (2025)*
 - 🗣️ **Languages:** English • Malayalam • Hindi
 
 ---
