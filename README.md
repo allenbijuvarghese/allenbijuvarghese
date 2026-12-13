@@ -17,7 +17,7 @@
 
 <!-- Animated Typing Focus -->
 <a href="https://github.com/allenbijuvarghese">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=900&color=C084FC&center=true&vCenter=true&multiline=false&width=680&lines=ML+%E2%80%A2+Computer+Vision+%E2%80%A2+NLP+%E2%80%A2+Explainable+AI;Building+Offline+Multi-Agent+%26+Real-Time+Vision+Systems;Open+to+ML%2FAI+Internships+%E2%80%94+Aiming+for+Dubai+%F0%9F%87%A6%F0%9F%87%AA" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=900&color=C084FC&center=true&vCenter=true&multiline=false&width=700&lines=Machine+Learning+%E2%80%A2+Applied+AI+%E2%80%A2+Data+Science;Building+End-to-End+ML+Models%2C+APIs+%26+Multi-Agent+Systems;Python+%E2%80%A2+PyTorch+%E2%80%A2+Scikit-Learn+%E2%80%A2+FastAPI+%E2%80%A2+SQL;Open+to+ML+%26+AI+Internships+%E2%80%94+Aiming+for+Dubai+%F0%9F%87%A6%F0%9F%87%AA" alt="Typing SVG" />
 </a>
 
 <br /><br />
@@ -35,15 +35,15 @@
 <h2 align="center">👋 About Me</h2>
 
 <p align="center">
-  I'm an <b>Artificial Intelligence &amp; Data Science undergraduate</b> at <b>SJCET Palai</b> (2023–2027), focused on building practical, explainable, and low-latency AI systems across Machine Learning, NLP, and Computer Vision.
+  I'm an <b>Artificial Intelligence &amp; Data Science undergraduate</b> at <b>SJCET Palai</b> (2023–2027), focused on building practical, production-ready ML systems, backend AI APIs, and data-driven applications.
 </p>
 
 <br />
 
 - 🎓 **Education:** B.Tech in Artificial Intelligence & Data Science — *SJCET Palai (APJ Abdul Kalam Technological University)*
-- 🧠 **Core Specialties:** Machine Learning, Computer Vision, Natural Language Processing & Explainable AI (XAI)
-- 🛠️ **What I Build:** End-to-end offline multi-agent pipelines, real-time edge vision systems & clinical ML screening apps
-- 🎯 **Career Goal:** Seeking **ML / AI Internships & Graduate Roles in Dubai, UAE**
+- 🧠 **Core Focus:** Machine Learning, Applied AI Engineering, NLP, Computer Vision & Explainable AI
+- 🛠️ **Engineering Stack:** End-to-end model training, FastAPI/Flask deployment, SQLite/SQL pipelines & multi-agent workflows
+- 🎯 **Career Goal:** Seeking **ML Engineer & AI Engineer Internships / Graduate Roles in Dubai, UAE**
 - 🗣️ **Languages:** English • Malayalam • Hindi
 
 ---
