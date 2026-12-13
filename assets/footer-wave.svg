@@ -2,17 +2,16 @@
   <defs>
     <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0B1120" />
-      <stop offset="50%" stop-color="#1E293B" />
-      <stop offset="100%" stop-color="#0284C7" />
+      <stop offset="50%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#6D28D9" />
     </linearGradient>
     <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.45" />
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.45" />
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.40" />
     </linearGradient>
   </defs>
 
   <path d="M0,42 C180,82 320,8 480,45 C640,82 760,18 900,48 L900,95 L0,95 Z" fill="url(#waveGrad2)" />
   <path d="M0,56 C160,24 340,88 520,52 C700,16 800,68 900,46 L900,95 L0,95 Z" fill="url(#waveGrad1)" />
 </svg>
-

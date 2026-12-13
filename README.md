@@ -32,156 +32,64 @@
 
 ---
 
-### 👋 About Me
-
-I'm an **Artificial Intelligence & Data Science undergraduate** at **SJCET Palai** (2023–2027) focused on building practical, end-to-end AI systems—from offline multi-agent emergency triage to real-time computer vision and clinical screening tools.
-
-<table>
-  <tr>
-    <td width="33%" valign="top" align="center">
-      <h4>🧠 Machine Learning &amp; NLP</h4>
-      <sub>Multi-agent workflows, calibrated classifiers, TF-IDF pipelines, and explainable risk models.</sub>
-    </td>
-    <td width="33%" valign="top" align="center">
-      <h4>👁️ Computer Vision</h4>
-      <sub>Real-time MediaPipe landmark tracking, OpenCV pipelines, and CLAHE color-space analysis.</sub>
-    </td>
-    <td width="33%" valign="top" align="center">
-      <h4>🇦🇪 Career Target</h4>
-      <sub>Open to <b>ML / AI Internships</b> and graduate roles — aiming to build AI in <b>Dubai, UAE</b>.</sub>
-    </td>
-  </tr>
-</table>
+<h2 align="center">👋 About Me</h2>
 
 <p align="center">
-  <b>🎓 B.Tech AI &amp; DS @ SJCET Palai (KTU)</b> &nbsp;•&nbsp;
-  <b>💼 2× AI &amp; DS Intern @ SRAI Smart Solutions</b> &nbsp;•&nbsp;
-  <b>🗣️ English • Malayalam • Hindi</b>
+  I'm an <b>Artificial Intelligence &amp; Data Science undergraduate</b> at <b>SJCET Palai</b> (2023–2027), focused on building practical, explainable, and low-latency AI systems across Machine Learning, NLP, and Computer Vision.
 </p>
-yes
----
 
-### Featured AI & ML Systems
+<br />
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🚨 <a href="https://github.com/allenbijuvarghese/CrisisMind-AI">CrisisMind AI</a></h3>
-      <sub><b>Multi-Agent Disaster Response System</b> • Offline AI/ML</sub>
-      <br /><br />
-      <ul>
-        <li>Built an <b>offline 6-agent pipeline</b> (classification, verification, severity, priority, resource allocation, route planning) with <b>zero external APIs</b>.</li>
-        <li>Trained <b>TF-IDF + Calibrated LinearSVC</b> on <b>7,100+ reports</b> (disaster tweets + synthetic Kerala scenarios incl. Malayalam/Manglish): <b>95.36% accuracy</b> (0.94 macro F1) on 8-class triage &amp; <b>96.16%</b> on severity assessment.</li>
-        <li>Implemented TF-IDF cosine + Haversine deduplication, P1–P4 SLA priority queuing, constraint-based dispatch over 500 simulated assets, and hazard detour routing (GUI/CLI + SQLite).</li>
-      </ul>
-      <code>Python</code> <code>Scikit-learn</code> <code>LinearSVC</code> <code>TF-IDF</code> <code>SQLite</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🩺 <a href="https://github.com/allenbijuvarghese/Smart-Pediatric-Vitality-Screening">Smart Pediatric Vitality &amp; Anemia Screening</a></h3>
-      <sub><b>AI/ML Healthcare Web App &amp; Manuscript</b> • Flask + CV</sub>
-      <br /><br />
-      <ul>
-        <li>Developed a <b>Flask</b> app combining anthropometric growth assessment with conjunctival image analysis to screen pediatric malnutrition and anemia risk.</li>
-        <li>Trained a tuned <b>Random Forest</b> on 5,000 WHO-standards-based simulated records (age, weight, height, MUAC, z-scores) for 3-class nutrition status.</li>
-        <li>Trained a <b>Random Forest</b> on 19 CLAHE-normalized color features across 710 CP-AnemiC images, reaching <b>80.28% accuracy</b> (<b>87% anemic recall</b>) on a stratified 20% hold-out.</li>
-      </ul>
-      <code>Python</code> <code>Flask</code> <code>OpenCV</code> <code>Random Forest</code> <code>Chart.js</code> <code>SQLite</code>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>🤟 Sign2Speak — Real-Time Sign Language Recognition</h3>
-      <sub><b>Computer Vision &amp; Accessibility</b> • Real-Time Edge ML</sub>
-      <br /><br />
-      <ul>
-        <li>Built a real-time webcam gesture-to-text and synthesized speech (<code>pyttsx3</code>) pipeline using <b>OpenCV</b> and <b>MediaPipe</b> hand landmarks.</li>
-        <li>Collected a custom gesture dataset and trained a <b>KNN classifier</b> (80:20 split), achieving <b>sub-200 ms recognition latency</b>.</li>
-      </ul>
-      <code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>KNN</code> <code>pyttsx3</code>
-    </td>
-  </tr>
-</table>
+- 🎓 **Education:** B.Tech in Artificial Intelligence & Data Science — *SJCET Palai (APJ Abdul Kalam Technological University)*
+- 🧠 **Core Specialties:** Machine Learning, Computer Vision, Natural Language Processing & Explainable AI (XAI)
+- 🛠️ **What I Build:** End-to-end offline multi-agent pipelines, real-time edge vision systems & clinical ML screening apps
+- 🎯 **Career Goal:** Seeking **ML / AI Internships & Graduate Roles in Dubai, UAE**
+- 📜 **Certification:** Python for Data Science — *NPTEL, IIT Madras (2025)*
+- 🗣️ **Languages:** English • Malayalam • Hindi
 
 ---
 
-### Tech Stack & Arsenal
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,sqlite,opencv,sklearn,flask,html,css,git,vscode" alt="Tech Stack Icons" />
-</div>
-
-<br />
+<h2 align="center">⚡ Tech Stack</h2>
 
 <div align="center">
 
-| Domain | Technologies & Methods |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| **ML & NLP** | ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) `Random Forest` `LinearSVC` `Logistic Regression` `KNN` `TF-IDF` `Feature Engineering` |
-| **Computer Vision** | ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) `MediaPipe` `CLAHE Normalization` `Color-Space Analysis` |
-| **Data & Web** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) `Matplotlib` ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) `Jinja2` `Chart.js` |
-| **Data & Tooling** | ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) `SQLAlchemy` ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) `VS Code` `Jupyter Notebook` `Google Colab` |
+  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv,fastapi,flask,sqlite,git,vscode" alt="Core AI & Development Stack" />
+
+  <br /><br />
+
+  <h4>🧠 AI, Machine Learning &amp; Computer Vision</h4>
+  <p>
+    <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+    <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
+    <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+    <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe" />
+    <img src="https://img.shields.io/badge/NLP_%26_TF--IDF-7C3AED?style=for-the-badge" alt="NLP and TF-IDF" />
+    <img src="https://img.shields.io/badge/Explainable_AI-6D28D9?style=for-the-badge" alt="Explainable AI" />
+  </p>
+
+  <h4>📊 Data Science &amp; Backend</h4>
+  <p>
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+    <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+    <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
+    <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+    <img src="https://img.shields.io/badge/Flask-1F2937?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  </p>
+
+  <h4>🗄️ Databases &amp; Tooling</h4>
+  <p>
+    <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL" />
+    <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+    <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge" alt="SQLAlchemy" />
+    <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js" />
+    <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+    <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
+    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+    <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  </p>
 
 </div>
-
----
-
-### Experience, Leadership & Credentials
-
-<details>
-<summary><b>💼 Internships — SRAI Smart Solutions Pvt. Ltd. (STEM Robotics International)</b></summary>
-<br />
-
-- **AI & Data Science Intern** *(Remote • 2025, 1 month)* — Completed hands-on AI & Data Science training; built practical ML workflows including a Bangalore rent classification model and data analytics tasks.
-- **AI & Data Science Intern** *(Remote • 2024, 1 month)* — Built foundational Python and AI mini-projects through applied training.
-
-</details>
-
-<details>
-<summary><b>🏆 Leadership & Campus Responsibility — SJCET Palai</b></summary>
-<br />
-
-- **Department Coordinator (AI & DS) — Asthra 11.0 National-Level Technical Fest (2025)**: Coordinated 11 technical competitions & workshops for 174 participants with 2–5 coordinators per event, managing registrations, scheduling, and an INR 75,000 budget.
-- **Student Coordinator — Industrial Visit (IV), Dept. of AI & DS (2025)**: Organized a 6-day industrial visit for 69 students and 4 faculty members, handling itinerary, logistics, and host-organization coordination.
-
-</details>
-
-<details>
-<summary><b>🎓 Education & Certification</b></summary>
-<br />
-
-- **B.Tech in Artificial Intelligence & Data Science** — St. Joseph's College of Engineering and Technology, Palai (KTU), *2023 – 2027*
-- **Python for Data Science** — *NPTEL, IIT Madras (2025)*
-
-</details>
-
----
-
-### GitHub Pulse
-
-<div align="center">
-
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=allenbijuvarghese&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
-<img height="175" src="https://streak-stats.demolab.com?user=allenbijuvarghese&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
-
-<br />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=allenbijuvarghese&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
-
-</div>
-
-<!--
-  Uncomment the contribution snake below once you enable GitHub Actions
-  on this repo (.github/workflows/snake.yml) and run it once!
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/allenbijuvarghese/allenbijuvarghese/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/allenbijuvarghese/allenbijuvarghese/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/allenbijuvarghese/allenbijuvarghese/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
--->
 
 ---
 
@@ -197,4 +105,3 @@ Open to **Machine Learning**, **Computer Vision**, and **AI Engineering** intern
 <img src="./assets/footer-wave.svg" width="100%" alt="Footer Wave" />
 
 </div>
-
