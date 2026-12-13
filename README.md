@@ -17,7 +17,7 @@
 
 <!-- Animated Typing Focus -->
 <a href="https://github.com/allenbijuvarghese">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=900&color=C084FC&center=true&vCenter=true&multiline=false&width=700&lines=Machine+Learning+%E2%80%A2+Applied+AI+%E2%80%A2+Data+Science;Building+End-to-End+ML+Models%2C+APIs+%26+Multi-Agent+Systems;Python+%E2%80%A2+PyTorch+%E2%80%A2+Scikit-Learn+%E2%80%A2+FastAPI+%E2%80%A2+SQL;Open+to+ML+%26+AI+Internships+%E2%80%94+Aiming+for+Dubai+%F0%9F%87%A6%F0%9F%87%AA" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=900&color=C084FC&center=true&vCenter=true&multiline=false&width=700&lines=Machine+Learning+%E2%80%A2+Applied+AI+%E2%80%A2+Data+Science;Building+End-to-End+ML+Models%2C+APIs+%26+Multi-Agent+Systems;Open+to+ML+%26+AI+Internships+%E2%80%94+Aiming+for+Dubai+%F0%9F%87%A6%F0%9F%87%AA" alt="Typing SVG" />
 </a>
 
 <br /><br />
